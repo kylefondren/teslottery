@@ -1,0 +1,373 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Nav --- */
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 32px;
+  gap: 32px;
+}
+
+.nav-logo {
+  font-weight: 200;
+  font-size: 20px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff;
+}
+
+/* --- Main content area --- */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px 80px;
+}
+
+/* --- Home --- */
+.home {
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.home h1 {
+  font-weight: 200;
+  font-size: clamp(36px, 6vw, 64px);
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+.home .tagline {
+  font-weight: 300;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 12px;
+}
+
+.pool-count {
+  font-weight: 300;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.35);
+  margin-bottom: 48px;
+}
+
+.cta-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #fff;
+  color: #000;
+}
+
+.btn-primary:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* --- Owner Form --- */
+.owner-form {
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.owner-form h2 {
+  font-weight: 200;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.owner-form .subtitle {
+  font-weight: 300;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 32px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input {
+  flex: 1;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 300;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.message {
+  font-size: 14px;
+  margin-top: 16px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.message.error {
+  color: #e44;
+}
+
+.message.success {
+  color: #4e4;
+}
+
+/* --- Removal Token Display --- */
+.token-display {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+  animation: slideUp 0.5s ease-out;
+}
+
+.token-display .token-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 8px;
+}
+
+.token-value {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.token-value code {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #fff;
+  word-break: break-all;
+}
+
+.copy-btn {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #fff;
+  white-space: nowrap;
+  transition: all 0.3s;
+}
+
+.copy-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.token-warning {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.35);
+  line-height: 1.5;
+}
+
+/* --- Buyer Draw --- */
+.buyer-draw {
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.buyer-draw h2 {
+  font-weight: 200;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.buyer-draw .subtitle {
+  font-weight: 300;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 32px;
+}
+
+.drawn-link {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: slideUp 0.5s ease-out;
+}
+
+.drawn-link .link-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 8px;
+}
+
+.drawn-link-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.drawn-link-value a {
+  font-size: 18px;
+  font-weight: 300;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+}
+
+.cooldown {
+  margin-top: 16px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* --- Remove Form --- */
+.remove-form {
+  margin-top: 48px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  width: 100%;
+  max-width: 480px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.remove-form h3 {
+  font-weight: 300;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 16px;
+}
+
+.remove-form .input-group {
+  flex-direction: column;
+}
+
+/* --- Footer --- */
+.footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Slot animation --- */
+.slot-animation {
+  height: 40px;
+  overflow: hidden;
+  margin: 16px 0;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.slot-animation .slot-track {
+  animation: slotSpin 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.slot-animation .slot-item {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.slot-animation .slot-item.final {
+  color: #fff;
+}
+
+@keyframes slotSpin {
+  from { transform: translateY(0); }
+  to { transform: translateY(var(--final-offset)); }
+}
